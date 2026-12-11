@@ -3,8 +3,8 @@
 ## Campus Route Planning
 ## Team Members
 
-- Yosef Amte
-- Lana Elmaraana
+- Yosef atme
+- Lana Elmaraane 
 
 ## Development Environment
 
