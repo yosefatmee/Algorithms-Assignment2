@@ -11,8 +11,10 @@
 - Language: C++17
 - Compiler: g++ 15.2.0
 - Environment: Ubuntu (WSL2)
-This project implements two graph algorithms in C++17:
 
+## Project Overview
+
+This project implements two graph algorithms in C++17:
 - Prim's algorithm for Minimum Spanning Tree (MST).
 - Dijkstra's algorithm for Shortest Path.
 
