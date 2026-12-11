@@ -1,7 +1,16 @@
 # Algorithms Assignment 2
 
 ## Campus Route Planning
+## Team Members
 
+- Yosef Amte
+- Lana Elmaraana
+
+## Development Environment
+
+- Language: C++17
+- Compiler: g++ 15.2.0
+- Environment: Ubuntu (WSL2)
 This project implements two graph algorithms in C++17:
 
 - Prim's algorithm for Minimum Spanning Tree (MST).
